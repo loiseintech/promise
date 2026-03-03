@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <body>
+    
+    <script>   
+        let myPromise=new Promise(function(resolve,reject){
+                let age=Math.random();
+                if(age>=0.5){
+                    resolve("Successful");
+                }else{
+                    reject("Failed");
+                }
+            });
+
+            myPromise
+            .then(function(result){
+                alert(result);
+            })
+            .catch(function(error){
+                alert(error);
+            });
+        </script>
+    </script>
+    </body>
+</html>

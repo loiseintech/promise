@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Chain Events</h1>
+
+        <script>
+           let myPromise=new Promise(function(resolve){
+            setTimeout(function(){
+                resolve("Step 1 done!");
+            },1000);
+           });
+           myPromise
+           .then(function(result){
+                alert(result);
+                return "Step 2 done";
+           })
+            .then(function(result){
+                alert(result);
+                return "Step 3 done";
+            })
+            .then(function(result){
+                alert(result);
+                
+            })
+        </script>
+    </body>
+</html>

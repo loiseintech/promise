@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+    <input type="number" id="age" placeholder="Enter your age">
+    <button onclick="check()">Check</button>
+
+    <script>
+        function check(){
+        let myPromise=new Promise(function(resolve,reject){
+                let age=document.getElementById("age").value;
+                if(age>=18){
+                    resolve("You are an adult");
+                }else{
+                    reject("You are a minor");
+                }
+            });
+
+            myPromise
+            .then(function(result){
+                alert(result);
+            })
+            .catch(function(error){
+                alert(error);
+            });
+        }
+        </script>
+    </script>
+    </body>
+</html>

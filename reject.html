@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            let myPromise=new Promise(function(resolve,reject){
+                let success=false;
+
+                if(success){
+                    resolve("Success!");
+                }else{
+                    reject("Error occured!");
+                }
+            });
+
+            myPromise
+            .then(function(result){
+                alert(result);
+            })
+            .catch(function(error){
+                alert(error);
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Login</h1>
+        <button onclick="enter()">Login</button>
+        <p id="output"></p>
+
+        <script>
+            function enter(){
+                document.getElementById("output").innerHTML="Checking...";
+                let myPromise=new Promise (function(resolve){
+                    setTimeout(function(){
+                        resolve("Login successful");
+                    },2000);
+                });
+                myPromise.then(function(result){
+                document.getElementById("output").innerHTML=result;
+            });
+        }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Promise Example</title>
+    </head>
+    <body>
+        <p id="output"></p>
+
+        <script>
+            let myPromise=new Promise(function(resolve,reject){
+                setTimeout (function(){
+                    resolve("Operation Successful!");
+                } ,2000);
+            });
+            myPromise.then(function(result){
+                document.getElementById("output").innerHTML=result;
+            });
+        </script>
+    </body>
+</html>
